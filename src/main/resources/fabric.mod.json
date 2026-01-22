@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "betblock",
+  "version": "${version}",
+  "name": "BETblock",
+  "description": "Gambling in MC",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/betblock/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "io.github.Shifter535.betblock.client.MainClient"
+    ],
+    "main": [
+      "io.github.Shifter535.betblock.Main"
+    ]
+  },
+  "mixins": [
+    "betblock.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
